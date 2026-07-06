@@ -1,0 +1,63 @@
+{
+  "name": "domainex",
+  "version": "2.0.0",
+  "description": "Domain Expansion — a small, framework-agnostic SSR + hydration engine. Turn any client-rendered React/Vue/vanilla component into fast, SEO-friendly server-rendered HTML that rehydrates into a live app in the browser. No Next.js required.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "ROADMAP.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ssr",
+    "server-side-rendering",
+    "hydration",
+    "seo",
+    "react",
+    "vue",
+    "esbuild",
+    "prerender",
+    "isomorphic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "^0.24.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.9",
+    "@babel/preset-env": "^7.26.9",
+    "@babel/preset-react": "^7.26.3",
+    "@vue/compiler-sfc": "^3.5.13",
+    "@vue/server-renderer": "^3.5.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vue": "^3.5.13"
+  },
+  "peerDependencies": {
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "@babel/preset-react": "^7.0.0",
+    "@vue/compiler-sfc": "^3.0.0",
+    "@vue/server-renderer": "^3.0.0",
+    "react": ">=18",
+    "react-dom": ">=18",
+    "vue": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@babel/core": { "optional": true },
+    "@babel/preset-env": { "optional": true },
+    "@babel/preset-react": { "optional": true },
+    "@vue/compiler-sfc": { "optional": true },
+    "@vue/server-renderer": { "optional": true },
+    "react": { "optional": true },
+    "react-dom": { "optional": true },
+    "vue": { "optional": true }
+  }
+}

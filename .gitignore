@@ -1,0 +1,12 @@
+node_modules
+
+# Build output
+dist/
+examples/dist/
+
+# Test scratch (temporary build dirs created by the e2e suite)
+test/.e2e-*
+
+# Logs & OS cruft
+*.log
+.DS_Store
